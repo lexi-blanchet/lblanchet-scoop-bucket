@@ -1,0 +1,30 @@
+{
+    "version": "3.1.1",
+    "description": "Premium Jellyfin client for Windows, Android, iOS, Linux, and macOS.",
+    "homepage": "https://moonfin.io",
+    "license": "GPL-3.0-only",
+    "innosetup": true,
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Moonfin-Client/Moonfin-Core/releases/download/3.1.1/Moonfin_Windows_v3.1.1.exe",
+            "hash": "8f7ba5f324e3a726da134bafa23cf580ac3c0df0aacdf804a0aff503e1b4f3d2"
+        }
+    },
+    "bin": "moonfin.exe",
+    "shortcuts": [
+        [
+            "moonfin.exe",
+            "Moonfin"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Moonfin-Client/Moonfin-Core"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Moonfin-Client/Moonfin-Core/releases/download/$version/Moonfin_Windows_v$version.exe"
+            }
+        }
+    }
+}
