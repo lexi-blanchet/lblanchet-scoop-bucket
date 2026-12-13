@@ -6,11 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://nightly.link/andrewrabert/jellium-desktop/workflows/build-windows/main/windows-x64.zip",
-            "hash": "d3106c842b1eb393e11c07b1b53356aa589e2b9be549a12a942872f968c613de"
+            "hash": "cf287560af2a2970aae91f02e34adb833cde5c1a9208f454c75d7829f3397a0d"
         },
         "arm64": {
             "url": "https://nightly.link/andrewrabert/jellium-desktop/workflows/build-windows/main/windows-arm64.zip",
-            "hash": "4073966cac47117757457fa00f99578259d0a241f38417fdd97f42bb9142baa3"
+            "hash": "0fcdadf08a006dce5456fca225e4401c6ae03cd4a339ad414c2c7a37a973dfd7"
         }
     },
     "installer": {
