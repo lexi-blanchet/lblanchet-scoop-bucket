@@ -1,5 +1,5 @@
 {
-    "version": "0a4c0f7",
+    "version": "5da08ba",
     "description": "Unofficial desktop client for the Jellyfin media server (Rust/CEF/MPV).",
     "homepage": "https://github.com/andrewrabert/jellium-desktop",
     "license": "GPL-3.0-only",
