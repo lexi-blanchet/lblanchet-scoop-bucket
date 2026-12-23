@@ -1,16 +1,16 @@
 {
-    "version": "5da08ba",
+    "version": "1e89573",
     "description": "Unofficial desktop client for the Jellyfin media server (Rust/CEF/MPV).",
     "homepage": "https://github.com/andrewrabert/jellium-desktop",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
             "url": "https://nightly.link/andrewrabert/jellium-desktop/workflows/build-windows/main/windows-x64.zip",
-            "hash": "221827d131e07de0764141e4e7753284e21f23026f037201e9bc66641337816c"
+            "hash": "11fafdf9fbec1c62a6a5d4cfaed6f201bfe2c91ec6ca4c03d80814b62843e979"
         },
         "arm64": {
             "url": "https://nightly.link/andrewrabert/jellium-desktop/workflows/build-windows/main/windows-arm64.zip",
-            "hash": "4751f67c7c38d44c66504855fcb1ada546b418e633f76d18c70ed6f42db4b574"
+            "hash": "0524aea87baba96f9a353c97a8646a160212fac10a06296c5a4e6ebd95c7b9e1"
         }
     },
     "installer": {
